@@ -1,0 +1,17 @@
+langchain==0.2.15
+langchain-core==0.2.39
+langchain-openai==0.1.9
+langchain-community==0.2.13
+
+langgraph==0.2.27
+langgraph-checkpoint==1.0.12
+
+openai==1.40.2
+tiktoken==0.7.0
+
+streamlit==1.32.0
+
+packaging==23.2
+pydantic==2.6.4
+tenacity==8.5.0
+pyyaml==6.0.1
